@@ -1,0 +1,63 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>恋爱评分系统</title>
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+    <div class="container">
+        <header>
+            <h1>💝 恋爱评分系统</h1>
+            <p class="subtitle">理性评估，感性选择</p>
+        </header>
+
+        <div class="score-summary">
+            <div class="total-score">
+                <div class="score-label">当前总分</div>
+                <div class="score-value" id="currentScore">0</div>
+                <div class="score-max">/ <span id="maxScore">100</span></div>
+            </div>
+            <div class="score-percentage">
+                <div class="percentage-bar">
+                    <div class="percentage-fill" id="percentageFill"></div>
+                </div>
+                <div class="percentage-text" id="percentageText">0%</div>
+            </div>
+        </div>
+
+        <div class="rating-section">
+            <div class="section-header">
+                <h2>评分项目</h2>
+                <div class="action-buttons">
+                    <button class="btn btn-secondary" onclick="resetAll()">重置</button>
+                    <button class="btn btn-primary" onclick="saveScore()">保存结果</button>
+                </div>
+            </div>
+
+            <div class="rating-items" id="ratingItems">
+                <!-- 评分项目将通过JavaScript动态生成 -->
+            </div>
+        </div>
+
+        <div class="result-section" id="resultSection">
+            <h2>评估结果</h2>
+            <div class="result-card">
+                <div class="result-level" id="resultLevel"></div>
+                <div class="result-message" id="resultMessage"></div>
+            </div>
+        </div>
+
+        <div class="history-section" id="historySection">
+            <h2>历史记录</h2>
+            <div class="history-list" id="historyList">
+                <!-- 历史记录将通过JavaScript动态生成 -->
+            </div>
+        </div>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
+
